@@ -1,0 +1,658 @@
+/* =========================================
+   GOOGLE FONT
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+/* =========================================
+   RESET
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero{
+    width:100%;
+    height:100vh;
+    position:relative;
+
+    background:
+    linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.82)),
+    url("images/hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+    overflow:hidden;
+}
+
+/* Hero Bottom Fade */
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:0;
+
+    width:100%;
+    height:180px;
+
+    background:linear-gradient(
+    to bottom,
+    transparent,
+    rgba(0,0,0,.8),
+    #000);
+
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    padding:25px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    z-index:100;
+
+}
+
+.logo{
+
+    width:170px;
+    cursor:pointer;
+
+}
+
+/* Right Side */
+
+.nav-right{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+/* Language */
+
+.language{
+
+    background:rgba(0,0,0,.60);
+
+    color:#fff;
+
+    border:1px solid rgba(255,255,255,.45);
+
+    padding:9px 16px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.language:hover{
+
+    border-color:#fff;
+
+}
+
+/* Sign In */
+
+.signin-btn{
+
+    background:#E50914;
+
+    color:#fff;
+
+    border:none;
+
+    padding:9px 18px;
+
+    border-radius:5px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.signin-btn:hover{
+
+    background:#C11119;
+
+    transform:scale(1.05);
+
+}
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.hero-content{
+
+    position:absolute;
+
+    top:45%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:90%;
+    max-width:900px;
+
+    text-align:center;
+
+}
+
+.hero-content h1{
+
+    font-size:56px;
+
+    font-weight:800;
+
+    line-height:1.15;
+
+    max-width:650px;
+
+    margin:0 auto 20px;
+
+}
+
+.hero-content h3{
+
+    font-size:24px;
+
+    font-weight:500;
+
+    margin-bottom:18px;
+
+}
+
+.hero-content p{
+
+    font-size:18px;
+
+    margin-bottom:30px;
+
+}
+
+/* =========================================
+   EMAIL BOX
+========================================= */
+
+.email-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+}
+
+.email-box input{
+
+    width:370px;
+
+    height:58px;
+
+    padding:0 18px;
+
+    background:rgba(0,0,0,.55);
+
+    color:#fff;
+
+    border:1px solid rgba(255,255,255,.45);
+
+    border-radius:5px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+.email-box input::placeholder{
+
+    color:#bbb;
+
+}
+
+.email-box button{
+
+    height:58px;
+
+    padding:0 30px;
+
+    border:none;
+
+    border-radius:5px;
+
+    background:#E50914;
+
+    color:#fff;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.email-box button:hover{
+
+    background:#C11119;
+
+    transform:scale(1.04);
+
+}
+/* =========================================
+   TRENDING SECTION
+========================================= */
+
+.trending{
+    padding: 35px 8% 70px;
+    background:#000;
+}
+
+.trending h2{
+    font-size:32px;
+    margin-bottom:30px;
+    font-weight:700;
+}
+
+.trending-wrapper{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.movie-slider{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    scrollbar-width:none;
+    flex:1;
+    padding:15px 0;
+}
+
+.movie-slider::-webkit-scrollbar{
+    display:none;
+}
+
+.movie-card{
+    min-width:180px;
+    position:relative;
+    padding-left:40px;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.movie-card img{
+    width:180px;
+    height:260px;
+    object-fit:cover;
+    border-radius:12px;
+    position:relative;
+    z-index:10;
+    transition:.35s;
+}
+
+.movie-card:hover img{
+    transform:scale(1.06);
+}
+
+.rank{
+    position:absolute;
+    left: 40px;
+    bottom:6px;
+    font-size:95px;
+    font-weight:900;
+    line-height:1;
+    color:#000;
+    -webkit-text-stroke:3px #fff;
+    z-index:20;
+}
+
+.arrow{
+    width:50px;
+    height:130px;
+    border:none;
+    border-radius:12px;
+    background:rgba(42,42,42,.8);
+    color:#fff;
+    font-size:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.arrow:hover{
+    background:#E50914;
+}
+
+/* =========================================
+   MORE REASONS
+========================================= */
+
+.reasons{
+    padding:70px 8%;
+}
+
+.reasons h2{
+    font-size:32px;
+    margin-bottom:30px;
+}
+
+.reason-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.reason-card{
+    min-height:300px;
+    padding:30px;
+    border-radius:18px;
+    background:linear-gradient(145deg,#1b1038,#2b0c26);
+    position:relative;
+    overflow:hidden;
+    transition:.35s;
+}
+
+.reason-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(229,9,20,.20);
+}
+
+.reason-card h3{
+    font-size:24px;
+    margin-bottom:18px;
+}
+
+.reason-card p{
+    color:#d4d4d4;
+    line-height:1.7;
+}
+
+.icon{
+    position:absolute;
+    right:25px;
+    bottom:25px;
+    font-size:50px;
+}
+
+/* =========================================
+   FAQ
+========================================= */
+
+.faq{
+    padding:70px 8%;
+}
+
+.faq h2{
+    font-size:32px;
+    margin-bottom:30px;
+}
+
+.faq-box{
+    margin-bottom:10px;
+}
+
+.question{
+    width:100%;
+    background:#2d2d2d;
+    color:#fff;
+    border:none;
+    padding:25px;
+    font-size:24px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.question:hover{
+    background:#414141;
+}
+
+.answer{
+    background:#2d2d2d;
+    overflow:hidden;
+    max-height:0;
+    padding:0 25px;
+    line-height:1.7;
+    transition:max-height .35s ease;
+}
+
+.answer.show{
+    max-height:250px;
+    padding:25px;
+}
+
+/* =========================================
+   BOTTOM EMAIL
+========================================= */
+
+.bottom-email{
+    padding:70px 8%;
+    text-align:center;
+}
+
+.bottom-email p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer{
+    padding:70px 8%;
+    color:#b3b3b3;
+}
+
+.footer p{
+    margin-bottom:25px;
+}
+
+.footer-links{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+    margin-bottom:35px;
+}
+
+.footer a{
+    color:#b3b3b3;
+    text-decoration:underline;
+    font-size:16px;
+}
+
+.footer a:hover{
+    color:#ffffff;
+    text-decoration:underline;
+}
+
+.language-btn{
+    background:transparent;
+    color:#fff;
+    border:1px solid #777;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.copyright{
+    margin-top:30px;
+    font-size:14px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width:768px){
+
+    .navbar{
+        padding:20px 5%;
+    }
+
+    .logo{
+        width:120px;
+    }
+
+    .hero-content h1{
+        font-size:36px;
+    }
+
+    .hero-content h3{
+        font-size:18px;
+    }
+
+    .email-box{
+        flex-direction:column;
+    }
+
+    .email-box input,
+    .email-box button{
+        width:100%;
+    }
+
+    .movie-card{
+        min-width:150px;
+    }
+
+    .movie-card img{
+        width:150px;
+        height:220px;
+    }
+
+    .rank{
+        font-size:90px;
+    }
+
+    .reason-container{
+        grid-template-columns:1fr;
+    }
+
+    .footer-links{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .arrow{
+        height:100px;
+        width:42px;
+    }
+}
+
+/* ================= NETFLIX LOADER ================= */
+
+#loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.loader-text{
+    display:flex;
+    gap:2px;
+}
+
+.loader-text span{
+    color:#E50914;
+    font-size:120px;
+    font-weight:900;
+    letter-spacing:2px;
+    font-family: 'Bebas Neue' , sans-serif;
+    letter-spacing: 3px;
+    font-weight: 400;
+
+    opacity:0;
+    transform:translateX(-30px);
+
+    animation:reveal .6s forwards;
+}
+
+.loader-text span:nth-child(1){animation-delay:.10s;}
+.loader-text span:nth-child(2){animation-delay:.22s;}
+.loader-text span:nth-child(3){animation-delay:.34s;}
+.loader-text span:nth-child(4){animation-delay:.46s;}
+.loader-text span:nth-child(5){animation-delay:.58s;}
+.loader-text span:nth-child(6){animation-delay:.70s;}
+.loader-text span:nth-child(7){animation-delay:.82s;}
+
+@keyframes reveal{
+
+    from{
+        opacity:0;
+        transform:translateX(-25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
